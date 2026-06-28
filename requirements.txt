@@ -1,8 +1,8 @@
 streamlit
-langchain
+langchain-core
 langchain-community
 langchain-google-genai
 faiss-cpu
 pymupdf
 python-dotenv
-sentence-transformers
+scikit-learn
